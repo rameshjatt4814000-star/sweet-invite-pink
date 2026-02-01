@@ -57,6 +57,21 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        pink: {
+          light: "hsl(var(--pink-light))",
+          medium: "hsl(var(--pink-medium))",
+          dark: "hsl(var(--pink-dark))",
+          glow: "hsl(var(--pink-glow))",
+        },
+      },
+      backgroundImage: {
+        "gradient-invitation": "linear-gradient(135deg, hsl(350 100% 95%) 0%, hsl(340 80% 90%) 50%, hsl(330 70% 88%) 100%)",
+      },
+      boxShadow: {
+        "invitation": "0 25px 50px -12px hsl(340 70% 50% / 0.25), 0 0 40px hsl(340 100% 80% / 0.15)",
+      },
+      fontFamily: {
+        display: ["'Quicksand'", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",

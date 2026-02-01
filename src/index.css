@@ -8,8 +8,8 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 350 100% 98%;
-    --foreground: 340 50% 20%;
+    --background: 350 100% 97%;
+    --foreground: 340 50% 25%;
 
     --card: 0 0% 100%;
     --card-foreground: 340 50% 20%;
@@ -17,16 +17,16 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 340 50% 20%;
 
-    --primary: 340 82% 65%;
+    --primary: 340 85% 55%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 340 60% 90%;
-    --secondary-foreground: 340 50% 30%;
+    --secondary: 30 15% 85%;
+    --secondary-foreground: 30 10% 40%;
 
     --muted: 340 30% 92%;
-    --muted-foreground: 340 20% 45%;
+    --muted-foreground: 340 15% 50%;
 
-    --accent: 340 75% 75%;
+    --accent: 340 75% 65%;
     --accent-foreground: 340 50% 20%;
 
     --destructive: 0 84.2% 60.2%;
@@ -36,13 +36,13 @@ All colors MUST be HSL.
     --input: 340 40% 85%;
     --ring: 340 82% 65%;
 
-    --radius: 1rem;
+    --radius: 1.5rem;
 
     /* Custom invitation colors */
-    --pink-light: 350 100% 95%;
-    --pink-medium: 340 82% 65%;
-    --pink-dark: 340 70% 50%;
-    --pink-glow: 340 100% 80%;
+    --pink-light: 350 100% 96%;
+    --pink-medium: 340 85% 58%;
+    --pink-dark: 340 80% 52%;
+    --pink-glow: 340 100% 75%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;

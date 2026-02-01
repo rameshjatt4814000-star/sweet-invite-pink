@@ -15,8 +15,8 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        yes: "bg-gradient-to-r from-pink-medium to-pink-dark text-primary-foreground shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 rounded-full font-semibold",
-        no: "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-full font-semibold border-2 border-pink-medium/30",
+        yes: "bg-gradient-to-r from-pink-dark via-pink-medium to-pink-dark text-primary-foreground shadow-[0_8px_30px_-5px_hsl(340_80%_52%/0.5)] hover:shadow-[0_12px_40px_-5px_hsl(340_80%_52%/0.6)] hover:scale-105 transition-all duration-300 rounded-full font-bold",
+        no: "bg-secondary/80 text-secondary-foreground/70 hover:bg-secondary rounded-full font-medium",
       },
       size: {
         default: "h-10 px-4 py-2",

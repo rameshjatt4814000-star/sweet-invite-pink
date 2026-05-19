@@ -45,7 +45,7 @@ const Index = () => {
         {/* Main heading */}
         <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">
           <span className="bg-gradient-to-r from-pink-dark via-pink-medium to-pink-dark bg-clip-text text-transparent">
-            Hey Priyanka!
+            Hey Sweetheart!
           </span>
           <span className="ml-2">💕</span>
         </h1>
